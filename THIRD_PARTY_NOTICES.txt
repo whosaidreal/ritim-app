@@ -28,7 +28,7 @@ Qt                                     6.12.0           LGPL-3.0                
 PySide6, Shiboken6                     6.12.0           LGPL-3.0                       https://download.qt.io/official_releases/QtForPython/
 Python                                 3.14.5           PSF-2.0                        https://www.python.org/downloads/source/
 OpenSSL (libssl, libcrypto)            3.0.20           Apache-2.0                     https://github.com/openssl/openssl
-NumPy (OpenBLAS ile)                   2.5.3            BSD-3-Clause                   https://github.com/numpy/numpy
+NumPy (OpenBLAS ile)                   2.5.4            BSD-3-Clause                   https://github.com/numpy/numpy
 python-soundfile                       0.14.0           BSD-3-Clause                   https://github.com/bastibe/python-soundfile
 libsndfile                             1.2.2            LGPL-2.1-or-later              https://github.com/libsndfile/libsndfile
   libFLAC, libogg, libvorbis, libopus  -                BSD-3-Clause                   https://github.com/xiph
@@ -5020,6 +5020,34 @@ documentation is licensed as follows:
     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING 
     FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER 
     DEALINGS IN THE SOFTWARE.
+
+==============================================================================
+Crossfeed after libbs2b, headphone corrections from AutoEq - MIT
+==============================================================================
+
+The crossfeed in ritim/audio/dsp.py computes the filters of libbs2b (https://bs2b.sourceforge.net/):
+Copyright (c) 2005 Boris Mikhaylov
+
+Headphone corrections are fetched, when the user picks a pair, from AutoEq
+(https://github.com/jaakkopasanen/AutoEq):
+Copyright (c) 2018-2022 Jaakko Pasanen
+
+Both are under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
 Chromaprint (fpcalc) and FFmpeg - GNU Lesser General Public License 2.1

@@ -32,15 +32,21 @@ programı Microsoft Store sürümünü bulursa onun yerine geçmeyi önerir; lis
   derinliği ve örnekleme hızı her an görünür.
 - **Her biçim, boşluksuz:** FLAC, ALAC, WAV, AIFF, MP3, AAC/M4A, Ogg Vorbis, Opus ve WMA çalar; parçalar arasında
   boşluk yoktur.
-- **Kapağın renginde:** arayüz ve görselleştirici albüm kapağının rengine bürünür. Listede anında arama, sıralama ve
-  sürükleyerek düzenleme.
+- **Kapağın renginde:** arayüz ve görselleştirici albüm kapağının rengine bürünür; her şarkı kendi albümünün kapağını
+  gösterir. Listede anında arama, sıralama ve sürükleyerek düzenleme.
+- **Şarkı sözleri:** müziği izler; bir satıra tıklayınca oraya gidersin. Yanındaki `.lrc` dosyasından, etiketlerinden ya
+  da izin verirsen LRCLIB'den gelir.
+- **Kitaplık ve CUE:** müzik klasörlerin albüm ve sanatçı olarak; tek dosyalık albümler parçalara ayrılır.
+- **Kulaklık ve ses:** kulaklığına özel düzeltme (AutoEq), crossfeed, ses analizi (sahte yüksek çözünürlük, dinamik
+  aralık, ses yüksekliği), etiketsiz şarkılarda da çalışan ReplayGain.
+- **Takılmadan:** şarkılar belleğe önden okunur; sabit disk meşgulken de müzik sürer.
 - **iPhone'a kablosuz:** bir kez 6 haneli kodla eşleşirsin; listelerin kapaklarıyla Wi-Fi üzerinden iPhone'una iner ve
-  internet olmadan da çalar.
+  internet olmadan da çalar. Telefon bilgisayardaki Ritim'e kumanda da olur.
 - **Ses CD'leri:** CD diskten dijital olarak okunur ve kendi kalitesinde çalar. Şarkı isimleri diskte yazılıysa oradan,
   değilse izin verirsen MusicBrainz'den ve parçanın ses izinden (AcoustID) bulunur. İstersen CD takınca Ritim açılır;
   CD'ye sağ tıklayınca da "Ritim ile çal" çıkar.
-- **Ayrıca:** medya tuşları, görev çubuğu önizlemesinde oynatma düğmeleri, ReplayGain, M3U, M3U8, PLS ve WPL listeleri;
-  Türkçe ve İngilizce arayüz.
+- **Ayrıca:** mini oynatıcı, uyku zamanlayıcısı, medya tuşları, görev çubuğu önizlemesinde oynatma düğmeleri, M3U, M3U8,
+  PLS ve WPL listeleri; Türkçe ve İngilizce arayüz.
 
 <p align="center">
   <img src="img/iphone-esitle.webp" width="230" alt="iPhone'da bilgisayardan bulunan listeler ve Eşitle düğmeleri">
@@ -48,8 +54,9 @@ programı Microsoft Store sürümünü bulursa onun yerine geçmeyi önerir; lis
   <img src="img/iphone-calar.webp" width="230" alt="iPhone'da çalar ekranı: FLAC, 24 bit, 96 kHz ve Hi-Res">
 </p>
 
-Hesap, reklam ya da veri toplama yoktur; Ritim internete yalnızca, izin verirsen, ses CD'lerinin şarkı isimlerini bulmak
-için bağlanır.
+Hesap, reklam ya da veri toplama yoktur; Ritim internete yalnızca izin verdiğin işler için bağlanır: CD'lerin şarkı
+isimleri, şarkı sözleri ve kapaklar, kulaklık listesi, yeni sürüm haberi. Ayrıntısı
+[gizlilik sayfasında](https://whosaidreal.github.io/ritim-app/gizlilik.html).
 
 Ritim, açık kaynaklı bileşenleri (Qt / PySide6, PortAudio, libsndfile ve diğerleri) değiştirmeden içerir. Lisansları:
 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
@@ -58,9 +65,10 @@ Ritim, açık kaynaklı bileşenleri (Qt / PySide6, PortAudio, libsndfile ve di�
 
 **English.** This repository hosts the public pages and the Windows releases of Ritim; the source code is not here.
 Ritim is a free hi-fi music player for Windows that plays the music files on your PC in full lossless quality, and
-bit-perfect with DAC Exclusive on. Its iPhone app receives your playlists over Wi-Fi and plays them offline. It plays
-audio CDs too and, if you allow it, finds their track names online. No account, no ads, no data collection; the
-interface is in English and Turkish.
+bit-perfect with DAC Exclusive on. Its iPhone app receives your playlists over Wi-Fi, plays them offline and is a remote
+control for the PC. Ritim plays audio CDs too, shows lyrics that follow the music, sorts your folders into a library and
+corrects the sound for your headphones. It goes online only for what you allow. No account, no ads, no data collection;
+the interface is in English and Turkish.
 [Download](https://whosaidreal.github.io/ritim-app/indir.html) ·
 [Support](https://whosaidreal.github.io/ritim-app/destek.html#en) ·
 [Privacy](https://whosaidreal.github.io/ritim-app/gizlilik.html#en).
