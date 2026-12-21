@@ -34,9 +34,11 @@ programı Microsoft Store sürümünü bulursa onun yerine geçmeyi önerir; lis
   boşluk yoktur.
 - **Kapağın renginde:** arayüz ve görselleştirici albüm kapağının rengine bürünür; her şarkı kendi albümünün kapağını
   gösterir. Listede anında arama, sıralama ve sürükleyerek düzenleme.
+- **Listeler:** listenin adına tıklayınca kayıtlı listelerin kapaklarıyla, parça sayıları ve süreleriyle açılır. Her
+  listenin kapağı şarkılarındaki dört albümün kapağıdır; istersen kendi seçtiğin bir resim olur ve iPhone'a da gider.
 - **Şarkı sözleri:** müziği izler; bir satıra tıklayınca oraya gidersin. Yanındaki `.lrc` dosyasından, etiketlerinden ya
   da izin verirsen LRCLIB'den gelir.
-- **Kitaplık ve CUE:** müzik klasörlerin albüm ve sanatçı olarak; tek dosyalık albümler parçalara ayrılır.
+- **Kitaplık ve CUE:** müzik klasörlerin albüm, sanatçı ve şarkı olarak; tek dosyalık albümler parçalara ayrılır.
 - **Kulaklık ve ses:** kulaklığına özel düzeltme (AutoEq), crossfeed, ses analizi (sahte yüksek çözünürlük, dinamik
   aralık, ses yüksekliği), etiketsiz şarkılarda da çalışan ReplayGain.
 - **Takılmadan:** şarkılar belleğe önden okunur; sabit disk meşgulken de müzik sürer.
@@ -46,7 +48,7 @@ programı Microsoft Store sürümünü bulursa onun yerine geçmeyi önerir; lis
   değilse izin verirsen MusicBrainz'den ve parçanın ses izinden (AcoustID) bulunur. İstersen CD takınca Ritim açılır;
   CD'ye sağ tıklayınca da "Ritim ile çal" çıkar.
 - **Ayrıca:** mini oynatıcı, uyku zamanlayıcısı, medya tuşları, görev çubuğu önizlemesinde oynatma düğmeleri, M3U, M3U8,
-  PLS ve WPL listeleri; Türkçe ve İngilizce arayüz.
+  PLS ve WPL listeleri; Türkçe, İngilizce ve Almanca arayüz.
 
 <p align="center">
   <img src="img/iphone-esitle.webp" width="230" alt="iPhone'da bilgisayardan bulunan listeler ve Eşitle düğmeleri">
@@ -68,7 +70,7 @@ Ritim is a free hi-fi music player for Windows that plays the music files on you
 bit-perfect with DAC Exclusive on. Its iPhone app receives your playlists over Wi-Fi, plays them offline and is a remote
 control for the PC. Ritim plays audio CDs too, shows lyrics that follow the music, sorts your folders into a library and
 corrects the sound for your headphones. It goes online only for what you allow. No account, no ads, no data collection;
-the interface is in English and Turkish.
+the interface is in English, Turkish and German.
 [Download](https://whosaidreal.github.io/ritim-app/indir.html) ·
 [Support](https://whosaidreal.github.io/ritim-app/destek.html#en) ·
 [Privacy](https://whosaidreal.github.io/ritim-app/gizlilik.html#en).
